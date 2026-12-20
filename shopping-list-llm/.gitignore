@@ -19,3 +19,6 @@ __pycache__/
 # IDE
 .idea/
 .vscode/
+
+# Артефакты агентских скиллов (симлинки в venv)
+.agents/
