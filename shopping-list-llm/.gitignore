@@ -1,0 +1,21 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Кэш pytest
+.pytest_cache/
+
+# Логи (могут содержать диагностику)
+*.log
+
+# Секреты (никогда не коммитим)
+.env
+*.env
+
+# IDE
+.idea/
+.vscode/

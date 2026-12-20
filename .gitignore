@@ -1,0 +1,13 @@
+# Виртуальное окружение (создаётся в корне воркспейса)
+.venv/
+venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Кэш pytest
+.pytest_cache/
+
+# Логи
+*.log
